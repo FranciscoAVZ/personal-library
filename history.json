@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mehr5ov9k7h6lc",
+    "userId": "mehr5m1ge9x6ci",
+    "action": "create",
+    "bookId": "mehr5ov8znmym6",
+    "details": "Creó El Quijote",
+    "when": "2025-08-18T23:35:02.949Z"
+  },
+  {
+    "id": "mehqniu8yoh80m",
+    "userId": "meda08jlho7vxf",
+    "action": "create",
+    "bookId": "mehqniu77xk0vw",
+    "details": "Creó El principito",
+    "when": "2025-08-18T23:20:55.328Z"
+  },
+  {
+    "id": "mehqm1pingyljv",
+    "userId": "meda08jlho7vxf",
+    "action": "delete",
+    "bookId": "meeirhkuyv4kz7",
+    "details": "Eliminó El principito",
+    "when": "2025-08-18T23:19:46.470Z"
+  },
+  {
+    "id": "mehqlkm4z5gvep",
+    "userId": "meda08jlho7vxf",
+    "action": "edit",
+    "bookId": "meddf0t2zt56uj",
+    "details": "Editó El principe",
+    "when": "2025-08-18T23:19:24.316Z"
+  },
+  {
+    "id": "mehq4a4cqtxyu0",
+    "userId": "mehq46xta8p8g3",
+    "action": "delete",
+    "bookId": "mehq49osv9uewd",
+    "details": "Eliminó El Quijote",
+    "when": "2025-08-18T23:05:57.564Z"
+  },
+  {
+    "id": "mehq49ou1zqlzd",
+    "userId": "mehq46xta8p8g3",
+    "action": "create",
+    "bookId": "mehq49osv9uewd",
+    "details": "Creó El Quijote",
+    "when": "2025-08-18T23:05:57.006Z"
+  },
+  {
+    "id": "meeirhkvgc1jvc",
+    "userId": "meda08jlho7vxf",
+    "action": "create",
+    "bookId": "meeirhkuyv4kz7",
+    "details": "Creó El principito",
+    "when": "2025-08-16T17:16:44.863Z"
+  },
+  {
+    "id": "meddf0t3hs94b7",
+    "userId": "meda08jlho7vxf",
+    "action": "create",
+    "bookId": "meddf0t2zt56uj",
+    "details": "Creó El principe",
+    "when": "2025-08-15T21:59:18.999Z"
+  }
+]

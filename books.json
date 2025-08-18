@@ -1,0 +1,40 @@
+[
+  {
+    "id": "meddf0t2zt56uj",
+    "userId": "meda08jlho7vxf",
+    "title": "El principe",
+    "author": "Nicolas Maquiavelo",
+    "year": "1532",
+    "era": "DC",
+    "genre": "No Ficción",
+    "tags": [
+      "Leer de nuevo",
+      "estuvo bueno."
+    ],
+    "note": ""
+  },
+  {
+    "id": "mehqniu77xk0vw",
+    "userId": "meda08jlho7vxf",
+    "title": "El principito",
+    "author": "Antoine de Saint-Exupéry",
+    "year": "1943",
+    "era": "DC",
+    "genre": "Ficción",
+    "tags": [
+      "Muy bueno"
+    ],
+    "note": "Recomendar"
+  },
+  {
+    "id": "mehr5ov8znmym6",
+    "userId": "mehr5m1ge9x6ci",
+    "title": "El Quijote",
+    "author": "Cervantes",
+    "year": "1605",
+    "era": "DC",
+    "genre": "Ficción",
+    "tags": [],
+    "note": "Clásico de la literatura"
+  }
+]
